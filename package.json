@@ -1,0 +1,34 @@
+{
+  "name": "webpilot-ai",
+  "version": "1.0.0",
+  "description": "WebPilot AI — Intelligent Website Automation Agent powered by Gemini + ADK + Playwright",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "dev": "npx tsx watch src/index.ts"
+  },
+  "keywords": [
+    "ai-agent",
+    "browser-automation",
+    "gemini",
+    "playwright",
+    "adk",
+    "webpilot"
+  ],
+  "author": "Aadish",
+  "license": "MIT",
+  "dependencies": {
+    "@google/adk": "^1.0.0",
+    "@google/genai": "^1.0.0",
+    "chalk": "^5.4.1",
+    "dotenv": "^16.5.0",
+    "playwright": "^1.52.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
